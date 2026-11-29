@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Stunting in infancy is associated with atypical activation of working memory and attention networks",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants in India, collected to examine how stunting in infancy relates to brain function. It supports analyses of working memory and attention network activation in stunted and non-stunted infants. The data were converted to BIDS-NIRS from an OSF deposit, with signal arrays and optode positions left unchanged and identifying metadata removed.",
-  "methods_description": "fNIRS recordings were converted to BIDS-NIRS (SNIRF) from 375 source files across 223 participant labels. Stimulus onsets were derived from the Homer s matrix. Optode positions are retained inside each SNIRF file, and measurement dates and times were removed to protect participant privacy.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants in India, collected to examine how stunting in infancy relates to brain function. The data support analyses of activation in working memory and attention networks. It is a BIDS-NIRS conversion of 375 recordings from 223 participant labels, with signal data left unchanged from the original source deposit.",
+  "methods_description": "fNIRS recordings were stored as SNIRF files with optode positions kept inside each file. Stimulus onsets were derived from the Homer s matrix. Condition names and durations were not stated by the source. Measurement dates and times were removed to protect participant privacy.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,9 +22,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "infant"
-    },
-    {
       "term": "stunting"
     },
     {
@@ -32,6 +29,9 @@
     },
     {
       "term": "attention"
+    },
+    {
+      "term": "infancy"
     },
     {
       "term": "child development"
@@ -68,5 +68,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "508c3c14e7004cc00be52475363dcc51def48d56357632237d6f026b1cac66a5"
+  "source_hash": "74aa491e8de1a07451457fa0e746183078d8ad6c3f6b295af996526a1e6304eb"
 }
