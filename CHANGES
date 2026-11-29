@@ -1,4 +1,9 @@
-1.0.0 2026-11-28
-  - Initial BIDS-NIRS conversion from the upstream release (format conversion only; see README).
+1.0.2 2026-11-29
+  - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history; the source release's own change log is kept under the first entry. No change description was removed.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.0).
+  - No data file changed.
+
 1.0.1 2026-11-29
   - Name: the OSF project title ('Stunting in Infancy') is shorter than a descriptive dataset name; the dataset is named after the article it holds the data for (doi:10.1038/s41562-023-01725-3).
+  - Change log of the source release, as published with it (versions of the source, not of this dataset):
+      - 1.0.0 2026-11-28: Initial BIDS-NIRS conversion from the upstream release (format conversion only; see README).
