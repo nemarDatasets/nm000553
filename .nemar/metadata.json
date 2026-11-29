@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Samuel H. Forbes": {
+      "orcid": "0000-0003-1022-4676"
+    },
+    "Sobanawartiny Wijeakumar": {
+      "orcid": "0000-0002-1008-3407"
+    },
+    "John P Spencer": {
+      "orcid": "0000-0002-7320-144X"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41562-023-01725-3",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000553",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000553",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Stunting in Infancy",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "3.17 GB (376 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "A BIDS-NIRS conversion of functional near-infrared spectroscopy (fNIRS) recordings from infants in India, collected to study how stunting in infancy relates to brain function. The dataset contains 375 recording files from 223 participant labels. The accompanying paper reports atypical activation of working memory and attention networks in stunted infants.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "stunting"
+    },
+    {
+      "term": "infancy"
+    },
+    {
+      "term": "working memory"
+    },
+    {
+      "term": "attention"
+    },
+    {
+      "term": "Malnutrition",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D044342"
+    }
+  ],
+  "source_hash": "9026f60120698d03e9872466dbec9e93755e15efdacb7cf635ecb7f8ec23869b"
+}
