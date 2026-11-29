@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from: Stunting in infancy is associated with atypical activation of working memory and attention networks",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants in India, collected to examine how stunting in infancy relates to brain function. The data support analyses showing that stunting is associated with atypical activation of working memory and attention networks. The recordings are converted to BIDS-NIRS format from the original OSF deposit, with signal arrays and optode positions unchanged.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Samuel H. Forbes": {
       "orcid": "0000-0003-1022-4676"
@@ -12,6 +16,28 @@
       "orcid": "0000-0002-7320-144X"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "stunting"
+    },
+    {
+      "term": "infancy"
+    },
+    {
+      "term": "working memory"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "child development"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1038/s41562-023-01725-3",
@@ -29,44 +55,20 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Stunting in Infancy",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "3.17 GB (376 files)"
   ],
   "formats": [
     ".json",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "A BIDS-NIRS conversion of functional near-infrared spectroscopy (fNIRS) recordings from infants in India, collected to study how stunting in infancy relates to brain function. The dataset contains 375 recording files from 223 participant labels. The accompanying paper reports atypical activation of working memory and attention networks in stunted infants.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "stunting"
-    },
-    {
-      "term": "infancy"
-    },
-    {
-      "term": "working memory"
-    },
-    {
-      "term": "attention"
-    },
-    {
-      "term": "Malnutrition",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D044342"
-    }
-  ],
-  "source_hash": "9026f60120698d03e9872466dbec9e93755e15efdacb7cf635ecb7f8ec23869b"
+  "methods_description": "fNIRS recordings were converted to BIDS-NIRS (SNIRF) from 375 source files across 223 participant labels. Stimulus onsets were derived from the Homer s matrix. Optode positions are retained inside each SNIRF file, and measurement dates and times were removed to protect participant privacy.",
+  "source_hash": "109d683652686a4fd40113d90aee02f6496a0068050def33341b1c0f81bb611a"
 }
