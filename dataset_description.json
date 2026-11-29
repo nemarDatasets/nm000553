@@ -1,0 +1,29 @@
+{
+  "Name": "Stunting in Infancy",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Samuel H. Forbes",
+    "Sobanawartiny Wijeakumar",
+    "John P Spencer"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/kc3n8/"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41562-023-01725-3"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework fNIRS intake (claude-fnirs-intake)",
+      "Description": "Format conversion to BIDS-NIRS; signal values unchanged; identifying metadata removed (see README)."
+    }
+  ],
+  "EthicsApprovals": [
+    "The research complies with all relevant ethical regulations. Approval for this study was provided by the Institutional Ethics Committee at the Community Empowerment Lab (CELIEC/2017002), Lucknow, India."
+  ]
+}

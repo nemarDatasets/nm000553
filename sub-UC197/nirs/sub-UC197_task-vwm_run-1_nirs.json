@@ -1,0 +1,18 @@
+{
+    "TaskName": "vwm",
+    "Manufacturer": "SNIRF",
+    "PowerLineFrequency": "n/a",
+    "SamplingFrequency": 25.0,
+    "SoftwareFilters": "n/a",
+    "RecordingDuration": 703.96,
+    "RecordingType": "continuous",
+    "EEGChannelCount": 0,
+    "EOGChannelCount": 0,
+    "ECGChannelCount": 0,
+    "EMGChannelCount": 0,
+    "MiscChannelCount": 0,
+    "TriggerChannelCount": 0,
+    "NIRSChannelCount": 72,
+    "NIRSSourceOptodeCount": 12,
+    "NIRSDetectorOptodeCount": 20
+}

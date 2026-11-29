@@ -1,0 +1,15 @@
+onset	duration	trial_type	value	sample
+155.88	0.0	condition1	1	3897
+177.24	0.0	condition3	3	4431
+194.04	0.0	condition2	2	4851
+212.96	0.0	condition3	3	5324
+850.52	0.0	condition1	1	21263
+871.12	0.0	condition2	2	21778
+888.36	0.0	condition4	4	22209
+898.44	0.0	condition5	5	22461
+908.48	0.0	condition4	4	22712
+937.92	0.0	condition2	2	23448
+956.56	0.0	condition3	3	23914
+975.64	0.0	condition2	2	24391
+1117.52	0.0	condition3	3	27938
+1228.8	0.0	condition1	1	30720

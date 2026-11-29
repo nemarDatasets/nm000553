@@ -1,0 +1,24 @@
+# Stunting in Infancy
+
+Source: https://osf.io/kc3n8/ (CC-BY-4.0). Authors as listed by the source (spec (verified against the record on 2026-11-28)): Samuel H. Forbes, Sobanawartiny Wijeakumar, John P Spencer.
+Related publication: https://doi.org/10.1038/s41562-023-01725-3
+
+This is a BIDS-NIRS conversion of 375 recording file(s) from 223 participant label(s).
+Subject, task and run labels are derived from the upstream file names; see participants.json for what each column means and how much the source documents it.
+
+## What was changed
+- Signal arrays, time vectors, wavelengths and optode positions are copied unchanged from the source files.
+- SNIRF metaDataTags were reduced to subject ID, units, measurement date/time and device tags; measurement date and time are removed (written as 'unknown'; scans.tsv acq_time n/a). Removed tags: none.
+- Upstream file names, which in some releases contain personal names, are replaced by BIDS names.
+
+
+## Optode positions
+Positions are kept inside each SNIRF file (probe group, units per LengthUnit) exactly as the source gives them. No optodes.tsv/coordsystem.json is written because the source does not state the coordinate system.
+
+## Not stated by the source
+- stim onsets from Homer s matrix; condition names and durations not stated (duration written 0)
+
+## Ethics
+Ethics statement, verbatim from the Methods of the paper this OSF project holds the data for (Wijeakumar et al., Nature Human Behaviour, doi:10.1038/s41562-023-01725-3; Europe PMC full text PMC10730391):
+
+> The research complies with all relevant ethical regulations. Approval for this study was provided by the Institutional Ethics Committee at the Community Empowerment Lab (CELIEC/2017002), Lucknow, India.
