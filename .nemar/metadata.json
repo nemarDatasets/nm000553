@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Stunting in infancy is associated with atypical activation of working memory and attention networks",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants in India, collected to examine how stunting in infancy relates to brain function. The data support analyses of activation in working memory and attention networks. It is a BIDS-NIRS conversion of 375 recordings from 223 participant labels, with signal data left unchanged from the original source deposit.",
-  "methods_description": "fNIRS recordings were stored as SNIRF files with optode positions kept inside each file. Stimulus onsets were derived from the Homer s matrix. Condition names and durations were not stated by the source. Measurement dates and times were removed to protect participant privacy.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants in India, collected during a visual working memory task. It accompanies a study examining how stunting in infancy relates to atypical activation of working memory and attention networks. The data are a signal-identical BIDS-NIRS conversion of 375 recordings from 223 participant labels, originally deposited on OSF.",
+  "methods_description": "fNIRS data were recorded at 25 Hz during a visual working memory task (vwm). Stimulus onsets were derived from Homer s matrices. Signal arrays, time vectors, wavelengths and optode positions are unchanged from the source SNIRF files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,19 +22,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "stunting"
-    },
-    {
       "term": "working memory"
     },
     {
-      "term": "attention"
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "stunting"
     },
     {
       "term": "infancy"
     },
     {
-      "term": "child development"
+      "term": "visual working memory task"
     }
   ],
   "related_identifiers": [
@@ -68,5 +70,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "74aa491e8de1a07451457fa0e746183078d8ad6c3f6b295af996526a1e6304eb"
+  "source_hash": "c34f4b0d0ae3c2c3269e607348f2d19767e18eabcfc9b4d70e3fee67d9728913"
 }
