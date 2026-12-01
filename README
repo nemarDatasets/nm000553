@@ -24,3 +24,16 @@ Positions are kept inside each SNIRF file (probe group, units per LengthUnit) ex
 Ethics statement, verbatim from the Methods of the paper this OSF project holds the data for (Wijeakumar et al., Nature Human Behaviour, doi:10.1038/s41562-023-01725-3; Europe PMC full text PMC10730391):
 
 > The research complies with all relevant ethical regulations. Approval for this study was provided by the Institutional Ethics Committee at the Community Empowerment Lab (CELIEC/2017002), Lucknow, India.
+
+## Citation and contact
+
+Samuel H. Forbes, Sobanawartiny Wijeakumar, John P Spencer. "Data from: Stunting in infancy is associated with atypical activation of working memory and attention networks". https://osf.io/kc3n8/. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The research complies with all relevant ethical regulations. Approval for this study was provided by the Institutional Ethics Committee at the Community Empowerment Lab (CELIEC/2017002), Lucknow, India..
+
+## At a glance
+
+- 223 participant(s); 375 SNIRF recording(s); task(s): vwm; device (sidecar): n/a; sampling 25.0 Hz (conversion is signal-identical; details in Conversion below).

@@ -1,7 +1,7 @@
 {
   "Name": "Data from: Stunting in infancy is associated with atypical activation of working memory and attention networks",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -25,5 +25,6 @@
   ],
   "EthicsApprovals": [
     "The research complies with all relevant ethical regulations. Approval for this study was provided by the Institutional Ethics Committee at the Community Empowerment Lab (CELIEC/2017002), Lucknow, India."
-  ]
+  ],
+  "HowToAcknowledge": "Please cite Samuel H. Forbes, Sobanawartiny Wijeakumar, John P Spencer. \"Data from: Stunting in infancy is associated with atypical activation of working memory and attention networks\". https://osf.io/kc3n8/, and this NEMAR deposit."
 }
