@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Stunting in Infancy: visual working memory fNIRS recordings",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants in rural India collected during a visual working memory task (task-vwm). It accompanies a study examining how stunting in infancy relates to atypical activation of working memory and attention networks. This BIDS-NIRS release converts 375 continuous-wave SNIRF recordings across 223 participant labels (63.32 hours at 25.0 Hz, 72 channels at 690 and 830 nm) from the OSF project \"Stunting in Infancy\" (https://osf.io/kc3n8/, CC-BY-4.0), preserving upstream signal arrays, time vectors, wavelengths, and optode positions, and includes a 4-file derivatives/neuralreport/ quality-control summary.",
-  "methods_description": "fNIRS data were recorded at 25 Hz during a visual working memory task (vwm). Stimulus onsets were derived from Homer s matrices. Signal arrays, time vectors, wavelengths and optode positions are unchanged from the source SNIRF files.",
+  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings from 223 infant participants in rural India during a visual working memory task. It is a BIDS-NIRS (SNIRF) conversion of the upstream OSF project 'Stunting in Infancy', which investigated how stunting in infancy relates to atypical activation of working memory and attention networks. The data comprise 375 continuous-wave recordings (about 63 hours) at 690 and 830 nm, with event timing and a quality-control summary.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 25 Hz with 12 sources and 20 detectors (36 source-detector pairs, 72 channels at 690 and 830 nm) while infants performed a visual working memory task across up to six runs. Upstream SNIRF signal arrays and optode positions were preserved. Event onsets were extracted from Homer stimulus matrices, and identifying metadata were removed during BIDS conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,21 +22,34 @@
       "term": "fNIRS"
     },
     {
-      "term": "working memory"
-    },
-    {
-      "term": "Attention",
+      "term": "Memory, Short-Term",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
     },
     {
       "term": "stunting"
     },
     {
-      "term": "infancy"
+      "term": "Infant",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
     },
     {
-      "term": "visual working memory task"
+      "term": "child development"
+    },
+    {
+      "term": "BIDS-NIRS"
+    },
+    {
+      "term": "malnutrition"
+    },
+    {
+      "term": "working memory"
+    },
+    {
+      "term": "India"
     }
   ],
   "related_identifiers": [
@@ -77,5 +90,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c34f4b0d0ae3c2c3269e607348f2d19767e18eabcfc9b4d70e3fee67d9728913"
+  "source_hash": "dcdef784933066f357a0c092fa3e201b32bd419fd69eee1f774fb9433205cc56"
 }
