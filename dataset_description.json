@@ -1,7 +1,7 @@
 {
-  "Name": "Data from: Stunting in infancy is associated with atypical activation of working memory and attention networks",
+  "Name": "Stunting in Infancy: visual working memory fNIRS recordings",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -11,20 +11,23 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://osf.io/kc3n8/"
+      "DOI": "10.17605/OSF.IO/KC3N8",
+      "URL": "https://osf.io/kc3n8/",
+      "Version": "2023-08-31"
     }
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.1038/s41562-023-01725-3"
+    "https://doi.org/10.1038/s41562-023-01725-3",
+    "https://osf.io/kc3n8/"
   ],
   "GeneratedBy": [
     {
       "Name": "nemar-digestion-framework fNIRS intake (claude-fnirs-intake)",
-      "Description": "Format conversion to BIDS-NIRS; signal values unchanged; identifying metadata removed (see README)."
+      "Description": "Format conversion of OSF project kc3n8 fNIRS recordings to BIDS-NIRS (SNIRF); signal arrays, time vectors, wavelengths, and optode positions preserved; identifying metadata removed (see README)."
     }
   ],
   "EthicsApprovals": [
     "The research complies with all relevant ethical regulations. Approval for this study was provided by the Institutional Ethics Committee at the Community Empowerment Lab (CELIEC/2017002), Lucknow, India."
   ],
-  "HowToAcknowledge": "Please cite Samuel H. Forbes, Sobanawartiny Wijeakumar, John P Spencer. \"Data from: Stunting in infancy is associated with atypical activation of working memory and attention networks\". https://osf.io/kc3n8/, and this NEMAR deposit."
+  "HowToAcknowledge": "Please cite the upstream OSF dataset: Samuel H. Forbes, Sobanawartiny Wijeakumar, John P Spencer (2023). \"Stunting in Infancy\", OSF, https://osf.io/kc3n8/ (https://doi.org/10.17605/OSF.IO/KC3N8, CC-BY-4.0), and the related publication: Sobanawartiny Wijeakumar, Samuel H. Forbes, Vincent A. Magnotta, Sean Deoni, Kiara Jackson, Vinay P. Singh, Madhuri Tiwari, Aarti Kumar, John P. Spencer (2023). \"Stunting in infancy is associated with atypical activation of working memory and attention networks\", Nature Human Behaviour, https://doi.org/10.1038/s41562-023-01725-3."
 }

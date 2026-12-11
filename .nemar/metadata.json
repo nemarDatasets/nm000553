@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Data from: Stunting in infancy is associated with atypical activation of working memory and attention networks",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants in India, collected during a visual working memory task. It accompanies a study examining how stunting in infancy relates to atypical activation of working memory and attention networks. The data are a signal-identical BIDS-NIRS conversion of 375 recordings from 223 participant labels, originally deposited on OSF.",
+  "title": "Stunting in Infancy: visual working memory fNIRS recordings",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants in rural India collected during a visual working memory task (task-vwm). It accompanies a study examining how stunting in infancy relates to atypical activation of working memory and attention networks. This BIDS-NIRS release converts 375 continuous-wave SNIRF recordings across 223 participant labels (63.32 hours at 25.0 Hz, 72 channels at 690 and 830 nm) from the OSF project \"Stunting in Infancy\" (https://osf.io/kc3n8/, CC-BY-4.0), preserving upstream signal arrays, time vectors, wavelengths, and optode positions, and includes a 4-file derivatives/neuralreport/ quality-control summary.",
   "methods_description": "fNIRS data were recorded at 25 Hz during a visual working memory task (vwm). Stimulus onsets were derived from Homer s matrices. Signal arrays, time vectors, wavelengths and optode positions are unchanged from the source SNIRF files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -41,6 +41,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "10.17605/OSF.IO/KC3N8",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
       "identifier": "10.1038/s41562-023-01725-3",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
@@ -65,7 +70,9 @@
     "3.17 GB (376 files)"
   ],
   "formats": [
+    ".html",
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"

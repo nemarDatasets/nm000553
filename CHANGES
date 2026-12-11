@@ -1,3 +1,8 @@
+1.0.6 2026-12-11
+  - Aligned dataset_description.json Name, README heading, and .nemar/metadata.json title to use the cited OSF project title "Stunting in Infancy" as the base Name ("Stunting in Infancy: visual working memory fNIRS recordings"), keeping the Nature Human Behaviour article (10.1038/s41562-023-01725-3) as the separate related publication and preserving the OSF kc3n8 (10.17605/OSF.IO/KC3N8, Version 2023-08-31, CC-BY-4.0) source attribution.
+  - Added 4-file sanitized derivatives/neuralreport/ quality-control summary and .gitattributes non-annex text/HTML rules, and updated README conversion scope descriptions.
+  - Version in dataset_description.json set to 1.0.6 (was 1.0.5).
+
 1.0.5 2026-12-02
   - repaired false no-licence boilerplate in README for open SPDX licence.
   - removed dangling Conversion section pointer from README At a glance.
@@ -22,3 +27,6 @@
   - Name: the OSF project title ('Stunting in Infancy') is shorter than a descriptive dataset name; the dataset is named after the article it holds the data for (doi:10.1038/s41562-023-01725-3).
   - Change log of the source release, as published with it (versions of the source, not of this dataset):
       - 1.0.0 2026-11-28: Initial BIDS-NIRS conversion from the upstream release (format conversion only; see README).
+
+1.0.0 2026-11-28
+  - Initial BIDS-NIRS conversion from the upstream release (format conversion only; see README).
