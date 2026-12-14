@@ -29,5 +29,6 @@
   "EthicsApprovals": [
     "The research complies with all relevant ethical regulations. Approval for this study was provided by the Institutional Ethics Committee at the Community Empowerment Lab (CELIEC/2017002), Lucknow, India."
   ],
-  "HowToAcknowledge": "Please cite the upstream OSF dataset: Samuel H. Forbes, Sobanawartiny Wijeakumar, John P Spencer (2023). \"Stunting in Infancy\", OSF, https://osf.io/kc3n8/ (https://doi.org/10.17605/OSF.IO/KC3N8, CC-BY-4.0), and the related publication: Sobanawartiny Wijeakumar, Samuel H. Forbes, Vincent A. Magnotta, Sean Deoni, Kiara Jackson, Vinay P. Singh, Madhuri Tiwari, Aarti Kumar, John P. Spencer (2023). \"Stunting in infancy is associated with atypical activation of working memory and attention networks\", Nature Human Behaviour, https://doi.org/10.1038/s41562-023-01725-3."
+  "HowToAcknowledge": "Please cite the upstream OSF dataset: Samuel H. Forbes, Sobanawartiny Wijeakumar, John P Spencer (2023). \"Stunting in Infancy\", OSF, https://osf.io/kc3n8/ (https://doi.org/10.17605/OSF.IO/KC3N8, CC-BY-4.0), and the related publication: Sobanawartiny Wijeakumar, Samuel H. Forbes, Vincent A. Magnotta, Sean Deoni, Kiara Jackson, Vinay P. Singh, Madhuri Tiwari, Aarti Kumar, John P. Spencer (2023). \"Stunting in infancy is associated with atypical activation of working memory and attention networks\", Nature Human Behaviour, https://doi.org/10.1038/s41562-023-01725-3.",
+  "DatasetDOI": "10.82901/nemar.nm000553"
 }
